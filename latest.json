@@ -9,11 +9,11 @@
     "url": "https://github.com/Romain-dsb/CoY-Engine/releases/latest"
   },
   "animations": {
-    "version": "1",
+    "version": "2",
     "path": "mods/animations/nba_animations.iff",
-    "url": "https://github.com/Romain-dsb/CoY-Engine/releases/download/anim/nba_animations.iff",
-    "sha256": "e761c0963bb6f8bdf32c20844ef982a1db2be48a2f6a4fd26cd182d4779ce2a1",
-    "size": 505175659
+    "url": "https://github.com/Romain-dsb/CoY-Engine/releases/download/anim/nba_animations_2.iff",
+    "sha256": "fe961d0e8433d9253ec81c54ac94964be14779f21a41e710b8b9240fcf533805",
+    "size": 505629592
   },
   "builds": [
     {
@@ -2551,6 +2551,7 @@
     "c540b236e8919eadc0f2d641157cdd2dd76f2b9656afd4fda98ceb057b0241c4": "2.8",
     "cc296cde6142aba817dc998db064c95836bbe223c07c5251c7a3e177a92e3056": "2.8.1",
     "f63c037534f8a7c42bf30da223f52634391878aa662458c1f8e2f0349be89f53": "2.9",
-    "a6d3f8f4071c333067baec722bd33dab146ffbc938d23365578775e98143230a": "2.9.1"
+    "a6d3f8f4071c333067baec722bd33dab146ffbc938d23365578775e98143230a": "2.9.1",
+    "fe961d0e8433d9253ec81c54ac94964be14779f21a41e710b8b9240fcf533805": "animations 2"
   }
 }
