@@ -195,6 +195,74 @@
     {
       "guid": "EC1588BD-DD2E-5E4F-5132-822395012778",
       "size": 86696,
+      "version": "2.9.3",
+      "game_update": "27 Nov 2026",
+      "url": "https://coy-licence.sheitanlevrai.workers.dev/file/adaaf0c9ec261e4146e715b7c4ead1fc9487ae62b522a07b54c692e473884968",
+      "sha256": "adaaf0c9ec261e4146e715b7c4ead1fc9487ae62b522a07b54c692e473884968",
+      "original_sha256": "235d33ace7d17aa237914a6dd484efff74a432bd70abe7498df28fc05972fab6",
+      "extras": [
+        {
+          "path": "franchisetuning/franchisetuning_postrelease.iff",
+          "guid": "AB06F1A8-0531-EAD2-53CE-87EAED751228",
+          "size": 1313968,
+          "url": "https://coy-licence.sheitanlevrai.workers.dev/file/cc296cde6142aba817dc998db064c95836bbe223c07c5251c7a3e177a92e3056",
+          "sha256": "cc296cde6142aba817dc998db064c95836bbe223c07c5251c7a3e177a92e3056",
+          "original_sha256": "ee8d5e2da26532ea8b779f954dd2cf90cf4dc585c84df9c90bcc48b221bb4caa"
+        }
+      ],
+      "game_files": [
+        {
+          "path": "mods/ai_metadata/motion_coaching.iff",
+          "url": "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/v2.8/mods/ai_metadata/motion_coaching.iff",
+          "sha256": "2e9669a8efc636f5abaf3ba87d1368b190f4dc79e52af91301d4745544572382",
+          "size": 3697212,
+          "sync_path": "ai_metadata/motion_coaching.iff",
+          "sync_guid": "4E869DC2-1E3F-8E67-9B01-B8EB57F99689",
+          "sync_size": 444752
+        },
+        {
+          "path": "mods/ai_metadata/gameplantool.iff",
+          "url": "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/v2.9/mods/ai_metadata/gameplantool.iff",
+          "sha256": "f63c037534f8a7c42bf30da223f52634391878aa662458c1f8e2f0349be89f53",
+          "size": 170494,
+          "sync_path": "ai_metadata/gameplantool.iff",
+          "sync_guid": "97EB174A-AA84-C140-26FA-EF6E773F719C",
+          "sync_size": 19968
+        }
+      ],
+      "live": {
+        "url": "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/v2.9/live_v29.bin",
+        "sha256": "21adf31449da2f547d96a80a00bd35ef9299c78488cd40c9ec96e546abb24022",
+        "size": 7673
+      }
+    },
+    {
+      "guid": "EC1588BD-DD2E-5E4F-5132-822395012778",
+      "size": 86696,
+      "version": "2.9.3",
+      "game_update": "27 Nov 2026",
+      "url": "https://coy-licence.sheitanlevrai.workers.dev/file/adaaf0c9ec261e4146e715b7c4ead1fc9487ae62b522a07b54c692e473884968",
+      "sha256": "adaaf0c9ec261e4146e715b7c4ead1fc9487ae62b522a07b54c692e473884968",
+      "original_sha256": "235d33ace7d17aa237914a6dd484efff74a432bd70abe7498df28fc05972fab6",
+      "extras": [
+        {
+          "path": "franchisetuning/franchisetuning_postrelease.iff",
+          "guid": "AB06F1A8-0531-EAD2-53CE-87EAED751228",
+          "size": 1313968,
+          "url": "https://coy-licence.sheitanlevrai.workers.dev/file/cc296cde6142aba817dc998db064c95836bbe223c07c5251c7a3e177a92e3056",
+          "sha256": "cc296cde6142aba817dc998db064c95836bbe223c07c5251c7a3e177a92e3056",
+          "original_sha256": "ee8d5e2da26532ea8b779f954dd2cf90cf4dc585c84df9c90bcc48b221bb4caa"
+        }
+      ],
+      "live": {
+        "url": "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/v2.9/live_v29.bin",
+        "sha256": "21adf31449da2f547d96a80a00bd35ef9299c78488cd40c9ec96e546abb24022",
+        "size": 7673
+      }
+    },
+    {
+      "guid": "EC1588BD-DD2E-5E4F-5132-822395012778",
+      "size": 86696,
       "version": "2.9.2",
       "game_update": "27 Nov 2026",
       "url": "https://coy-licence.sheitanlevrai.workers.dev/file/9ff2b2c17495a823e673029c6b27ff19b7c840d85e98bcadf962444f43815a02",
@@ -2621,6 +2689,7 @@
     "f63c037534f8a7c42bf30da223f52634391878aa662458c1f8e2f0349be89f53": "2.9",
     "a6d3f8f4071c333067baec722bd33dab146ffbc938d23365578775e98143230a": "2.9.1",
     "fe961d0e8433d9253ec81c54ac94964be14779f21a41e710b8b9240fcf533805": "animations 2",
-    "9ff2b2c17495a823e673029c6b27ff19b7c840d85e98bcadf962444f43815a02": "2.9.2"
+    "9ff2b2c17495a823e673029c6b27ff19b7c840d85e98bcadf962444f43815a02": "2.9.2",
+    "adaaf0c9ec261e4146e715b7c4ead1fc9487ae62b522a07b54c692e473884968": "2.9.3"
   }
 }
