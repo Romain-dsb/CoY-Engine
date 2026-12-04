@@ -5,8 +5,17 @@
   "license_server": "https://coy-licence.sheitanlevrai.workers.dev",
   "buy_url": "https://ko-fi.com/s/0dc5a7eaf4",
   "app": {
-    "min": "2026-12-04",
-    "url": "https://github.com/Romain-dsb/CoY-Engine/releases/latest"
+    "min": "2026-12-04b",
+    "url": "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/app/2026-12-04b/CoY_Engine.exe",
+    "exe": {
+      "build": "2026-12-04b",
+      "urls": [
+        "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/app/2026-12-04b/CoY_Engine.exe",
+        "https://github.com/Romain-dsb/CoY-Engine/raw/main/files/app/2026-12-04b/CoY_Engine.exe"
+      ],
+      "sha256": "2c8044aa6f2df5867cf02674ce7d15ac46d59e9f2f57ae47f88023c96363bc3f",
+      "size": 11037696
+    }
   },
   "animations": {
     "version": "2",
@@ -192,6 +201,66 @@
     }
   ],
   "builds_v3": [
+    {
+      "guid": "5125A6CB-9497-0721-9431-F2739DE23214",
+      "size": 86726,
+      "version": "2.9.6",
+      "game_update": "2 Dec 2026",
+      "url": "",
+      "sha256": "adead2bef8e63d78183098701f910d43f54b3f1ef67c8c4ab168567d19b98876",
+      "original_sha256": "adead2bef8e63d78183098701f910d43f54b3f1ef67c8c4ab168567d19b98876",
+      "extras": [],
+      "game_files": [
+        {
+          "path": "mods/ai_metadata/motion_coaching.iff",
+          "url": "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/v2.8/mods/ai_metadata/motion_coaching.iff",
+          "sha256": "2e9669a8efc636f5abaf3ba87d1368b190f4dc79e52af91301d4745544572382",
+          "size": 3697212,
+          "sync_path": "ai_metadata/motion_coaching.iff",
+          "sync_guid": "4500ADA7-93F9-27FE-54E2-344EF1F89F2A",
+          "sync_size": 444782,
+          "sync_crc": 589070572,
+          "sync_isize": 3697212
+        },
+        {
+          "path": "mods/ai_metadata/gameplantool.iff",
+          "url": "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/v2.9/mods/ai_metadata/gameplantool.iff",
+          "sha256": "f63c037534f8a7c42bf30da223f52634391878aa662458c1f8e2f0349be89f53",
+          "size": 170494,
+          "sync_path": "ai_metadata/gameplantool.iff",
+          "sync_guid": "B257E4E3-6FC6-5425-6632-321386770A93",
+          "sync_size": 19998,
+          "sync_crc": 2764660690,
+          "sync_isize": 103358
+        }
+      ],
+      "live": {
+        "url": "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/v2.9.6/live_v296.bin",
+        "sha256": "2bdec8b86e58cc0e75f490437b02569bfdf8f442c2e11328b3944045f11617ae",
+        "size": 69465
+      },
+      "tuning_in_memory": true,
+      "content_crc": 2435512164,
+      "content_size": 529414
+    },
+    {
+      "guid": "5125A6CB-9497-0721-9431-F2739DE23214",
+      "size": 86726,
+      "version": "2.9.6",
+      "game_update": "2 Dec 2026",
+      "url": "",
+      "sha256": "adead2bef8e63d78183098701f910d43f54b3f1ef67c8c4ab168567d19b98876",
+      "original_sha256": "adead2bef8e63d78183098701f910d43f54b3f1ef67c8c4ab168567d19b98876",
+      "extras": [],
+      "live": {
+        "url": "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/v2.9.6/live_v296.bin",
+        "sha256": "2bdec8b86e58cc0e75f490437b02569bfdf8f442c2e11328b3944045f11617ae",
+        "size": 69465
+      },
+      "tuning_in_memory": true,
+      "content_crc": 2435512164,
+      "content_size": 529414
+    },
     {
       "guid": "5125A6CB-9497-0721-9431-F2739DE23214",
       "size": 86726,
