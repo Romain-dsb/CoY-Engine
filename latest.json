@@ -5,16 +5,16 @@
   "license_server": "https://coy-licence.sheitanlevrai.workers.dev",
   "buy_url": "https://ko-fi.com/s/0dc5a7eaf4",
   "app": {
-    "min": "2026-12-10",
-    "url": "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/app/2026-12-10/CoY_Engine.exe",
+    "min": "2026-12-11",
+    "url": "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/app/2026-12-11/CoY_Engine.exe",
     "exe": {
-      "build": "2026-12-10",
+      "build": "2026-12-11",
       "urls": [
-        "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/app/2026-12-10/CoY_Engine.exe",
-        "https://github.com/Romain-dsb/CoY-Engine/raw/main/files/app/2026-12-10/CoY_Engine.exe"
+        "https://raw.githubusercontent.com/Romain-dsb/CoY-Engine/main/files/app/2026-12-11/CoY_Engine.exe",
+        "https://github.com/Romain-dsb/CoY-Engine/raw/main/files/app/2026-12-11/CoY_Engine.exe"
       ],
-      "sha256": "4bade13a6908060d6a827cde0ac20d73c4914053044b253cc10b0a731a326f1d",
-      "size": 11265024
+      "sha256": "a274c4d3ce3cc1ca8b0762d8ddcad493d41974ffd08f666f3a44a08b42a99dfa",
+      "size": 11267584
     }
   },
   "animations": {
